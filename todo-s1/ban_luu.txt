@@ -1,0 +1,12 @@
+Báo cáo tuần đến 11/12/2026
+Tổng số việc: 7
+Đã xong: 1
+Quá hạn: 4
+Việc trễ theo người:
+- Nam: 2
+- An: 1
+- Bình: 0
+- Hà: 0
+- Chưa giao: 1
+Sắp đến hạn (thứ Bảy – thứ Hai):
+- Chuẩn bị demo · Bình · 14/12
